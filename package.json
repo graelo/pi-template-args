@@ -1,0 +1,49 @@
+{
+  "name": "@graelo/pi-template-args",
+  "version": "0.1.0",
+  "description": "Inline !`cmd` and ```! block shell substitution in Pi prompt templates, without touching the system prompt",
+  "type": "module",
+  "main": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "tsx --test test/**/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.7.0",
+    "@types/node": "^24",
+    "tsx": "^4.23.11",
+    "typescript": "^6.0.3"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graelo/pi-template-args.git"
+  },
+  "keywords": [
+    "pi-extension",
+    "pi-package",
+    "pi",
+    "prompt-templates",
+    "shell-substitution"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "contributors": [
+    "graelo <graelo@graelo.cc>"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
